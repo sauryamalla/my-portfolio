@@ -1,0 +1,231 @@
+
+body{
+    background-color: white;
+    margin:0px;
+}
+header {
+    background-color: beige;
+    display:flow-root;
+    position: sticky;
+    top:0px;
+    z-index:1000;
+}
+h1{
+    color: navy;
+    float: left;
+}
+nav{
+    float: right;
+}
+li{
+    display: inline-block;
+}
+#Bio{
+    clear:both;
+    background-color: black;
+    border-radius: 10px;
+}
+img{
+    float:right;
+    
+    position:relative;
+    bottom: 435px;
+ }
+h3{
+    font-style:oblique;
+    font-size: 130px;
+    color:beige;
+}
+#pbio{
+    font-size:35px;
+    color: white;
+    position: relative;
+    bottom: 120px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+
+}
+h2{
+    font-size: 30px;
+    color:beige;
+}
+#pabout{
+    font-size:25px;
+    color:white;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    position:relative;
+    left: 155px;
+    font-size: 40px;
+}
+a{
+    color:navy;
+    text-decoration:none;
+}
+#b1{
+    border-radius: 10px;
+    background-color:rgb(103, 88, 2);
+    color:beige;
+    cursor:pointer;
+    height: 50px;
+    width: 170px;
+    position: relative;
+    bottom: 95px;
+    left: 85px;
+    font-size: 20px;
+
+}
+#b2{
+       border-radius: 10px;
+    background-color:rgb(103, 88, 2);
+    color:beige;
+    cursor:pointer;
+    height: 50px;
+    width: 170px;
+    position: relative;
+    bottom: 95px;
+    left: 115px;
+    font-size: 20px;
+}
+#ab{
+    text-align:center;
+    font-size:50px;
+    font-style:oblique;
+    position:relative;
+    left:80px;
+}
+#about{
+    position:relative;
+    top:20px;
+    background-color: black;
+    border-radius:10px;
+}
+#ed{
+    text-align: center;
+    font-size:80px;
+    font-style:oblique;
+}
+#Education{
+    background-color: black;
+    border-radius: 10px; 
+    position:relative;
+    top: 0px;
+}
+table{
+    color:white;
+    width: 100%;
+    height: 300px;
+    position: relative;
+    bottom: 60px;
+    top: 30px;
+}
+#in{
+     text-align: center;
+    font-size:80px;
+    font-style:oblique;
+}
+#li1 {
+    position:relative; 
+    left: 130px;
+    li{
+        color:beige;
+        font-size: 40px;
+        text-align: center;
+        border: 1px solid beige;
+        border-radius: 10px;
+        display: inline-block;
+        height: 300px;
+        width : 25%;
+        margin-right: 30px;
+        p{
+            font-size: 25px;
+            font-family:'Times New Roman', Times, serif;
+            position: relative;
+            top: 40px;
+            text-align:center;
+            color:white;
+        }
+    }
+    
+}
+#li2{
+      position:relative; 
+    left: 130px;
+    li{
+        color:beige;
+        font-size: 40px;
+        text-align: center;
+        border: 1px solid beige;
+        border-radius: 10px;
+        display: inline-block;
+        height: 300px;
+        width : 25%;
+        margin-right: 30px;
+        p{
+            font-size: 25px;
+            font-family:'Times New Roman', Times, serif;
+            position: relative;
+            top: 40px;
+            text-align:center;
+            color:white;
+        }
+    }
+}
+#hob{
+     text-align: center;
+    font-size:80px;
+    font-style:oblique;
+}
+#interest{
+     background-color: black;
+    border-radius: 10px; 
+    position:relative;
+    top:0px;
+
+}
+#con{
+    float:left;
+    font-size:80px;
+    font-style:oblique;
+
+}
+form{
+    color:white;
+    width: 40%;
+    height: 300px;
+    float: right;
+    position: relative;
+    top: 70px;
+    input{
+        border:1px solid beige;
+        border-radius: 10px;
+    }
+}
+#contact{
+    background-color: black;
+    border-radius:10px;
+    display:flow-root;
+    position: relative;
+    top: 10px;
+}
+footer{
+    p{
+        color:navy;
+        position:relative;
+        top:30px;
+        text-align:center;
+    }
+    li{
+        color:navy;
+        text-align: center;
+        position: relative;
+        top:40px;
+    }
+    background-color: beige;
+    position:relative;
+    top:0px;
+    width:100%;
+    height: 100px;
+
+}
+#handles{
+    text-align: center;
+}
