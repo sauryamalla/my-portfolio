@@ -29,7 +29,8 @@ img{
     float:right;
     
     position:relative;
-    bottom: 435px;
+    bottom: 600px;
+    left: 50px;
  }
 h3{
     font-style:oblique;
@@ -47,6 +48,7 @@ h3{
 h2{
     font-size: 30px;
     color:beige;
+    
 }
 #pabout{
     font-size:25px;
